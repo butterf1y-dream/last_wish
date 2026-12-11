@@ -29,6 +29,7 @@ cd ../csi_recv && idf.py -p /dev/ttyUSB0 flash
 .venv/bin/python host/csi_record.py --port /dev/ttyUSB0 --label still --seconds 60
 .venv/bin/python host/csi_record.py --port /dev/ttyUSB0 --label walk --seconds 60
 .venv/bin/python host/csi_baseline.py data/csi/still_*.csv data/csi/walk_*.csv
+.venv/bin/python host/csi_timeline.py data/csi/hand_xxx.csv -o out/timeline.png
 ```
 
 ## 주의
